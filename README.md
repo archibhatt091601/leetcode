@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/archibhatt091601/leetcode/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/archibhatt091601/leetcode/tree/master/0075-sort-colors) |
 | [0704-binary-search](https://github.com/archibhatt091601/leetcode/tree/master/0704-binary-search) |
 ## Two Pointers
@@ -49,5 +50,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/archibhatt091601/leetcode/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/archibhatt091601/leetcode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
